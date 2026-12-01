@@ -1,0 +1,15 @@
+{
+  "id": "greater-than-gin",
+  "brand": "Greater Than",
+  "product": "London Dry Gin",
+  "manufacturer": "Nao Spirits",
+  "category": "gin",
+  "abv": 42.8,
+  "abv_qualifier": "exact",
+  "pack_sizes_ml": [
+    750
+  ],
+  "sources": [],
+  "verified": false,
+  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+}

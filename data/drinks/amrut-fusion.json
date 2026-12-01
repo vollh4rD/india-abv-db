@@ -1,0 +1,16 @@
+{
+  "id": "amrut-fusion",
+  "brand": "Amrut",
+  "product": "Fusion Single Malt",
+  "manufacturer": "Amrut Distilleries",
+  "category": "whisky",
+  "abv": 50,
+  "abv_qualifier": "exact",
+  "pack_sizes_ml": [
+    700,
+    750
+  ],
+  "sources": [],
+  "verified": false,
+  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+}
