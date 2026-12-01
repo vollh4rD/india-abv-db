@@ -1,7 +1,7 @@
 {
   "id": "royal-stag-whisky",
   "brand": "Royal Stag",
-  "product": "Whisky",
+  "product": "Deluxe Whisky",
   "manufacturer": "Pernod Ricard India",
   "category": "whisky",
   "abv": 42.8,
@@ -12,7 +12,13 @@
     750,
     1000
   ],
-  "sources": [],
-  "verified": false,
-  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Also 42.8% per winewhiskyworld.com.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.restaurantindia.in/article/top-20-trendy-whiskeys-you-must-try-once.13499",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
 }

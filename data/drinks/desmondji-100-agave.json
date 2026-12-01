@@ -1,0 +1,21 @@
+{
+  "id": "desmondji-100-agave",
+  "brand": "DesmondJi",
+  "product": "100% Agave",
+  "manufacturer": "Agave India",
+  "category": "tequila",
+  "abv": 40,
+  "abv_qualifier": "exact",
+  "pack_sizes_ml": [
+    750
+  ],
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Indian agave spirit, not legally tequila.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://unsobered.com/all-about-desmondji-agave",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

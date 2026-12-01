@@ -1,0 +1,18 @@
+{
+  "id": "bira-91-boom-strong",
+  "brand": "Bira 91",
+  "product": "Boom Strong",
+  "manufacturer": "B9 Beverages",
+  "category": "beer",
+  "abv": 8,
+  "abv_qualifier": "max",
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Sources conflict (6.6%, 7%, 7.5%).",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.restaurantindia.in/article/top-5-strong-beer-brands-in-india-bold-brews-for-the-bold-drinker.14419",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

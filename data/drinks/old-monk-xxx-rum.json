@@ -12,7 +12,13 @@
     750,
     1000
   ],
-  "sources": [],
-  "verified": false,
-  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+  "notes": "Sourced from a third-party web page, not yet checked against a label.",
+  "sources": [
+    {
+      "type": "retailer-listing",
+      "url": "https://www.spiritradar.com/rum-db/old-monk-xxx-supreme-42.8-percent-700ml/",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
 }

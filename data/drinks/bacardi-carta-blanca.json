@@ -1,0 +1,18 @@
+{
+  "id": "bacardi-carta-blanca",
+  "brand": "Bacardi",
+  "product": "Carta Blanca",
+  "manufacturer": "Bacardi India",
+  "category": "rum",
+  "abv": 42.8,
+  "abv_qualifier": "exact",
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Sources conflict: one Goa retailer lists 37.5% for an Indian-made 1L; international spec is 40%.",
+  "sources": [
+    {
+      "type": "retailer-listing",
+      "url": "https://bigbfreshstore.com/product/bacardi-carta-blanca-super-premium-superior-white-rum-bottle-with-42-8-alcohol/",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

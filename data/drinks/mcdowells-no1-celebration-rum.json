@@ -7,12 +7,15 @@
   "abv": 42.8,
   "abv_qualifier": "exact",
   "pack_sizes_ml": [
-    180,
-    375,
-    750,
-    1000
+    750
   ],
-  "sources": [],
-  "verified": false,
-  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+  "notes": "Sourced from a third-party web page, not yet checked against a label.",
+  "sources": [
+    {
+      "type": "retailer-listing",
+      "url": "https://sipdirect.com/products/mcdowells-no-1-celebration-classic-xxx-rum",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
 }

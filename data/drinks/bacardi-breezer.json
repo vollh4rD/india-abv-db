@@ -1,0 +1,18 @@
+{
+  "id": "bacardi-breezer",
+  "brand": "Bacardi",
+  "product": "Breezer",
+  "manufacturer": "Bacardi India",
+  "category": "rtd",
+  "abv": 4.8,
+  "abv_qualifier": "exact",
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Regular flavours, about 4.8%.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://magicpin.in/blog/india/mumbai/food-and-beverage/breezer",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

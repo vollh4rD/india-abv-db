@@ -9,7 +9,13 @@
   "pack_sizes_ml": [
     750
   ],
-  "sources": [],
-  "verified": false,
-  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Some export references list 40%.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://unsobered.com/greater-than-gin-complete-guide",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
 }

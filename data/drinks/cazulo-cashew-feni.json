@@ -1,0 +1,18 @@
+{
+  "id": "cazulo-cashew-feni",
+  "brand": "Cazulo",
+  "product": "Premium Cashew Feni",
+  "manufacturer": "Vaz Liquor Industries",
+  "category": "feni",
+  "abv": 42.8,
+  "abv_qualifier": "exact",
+  "notes": "Sourced from a third-party web page, not yet checked against a label.",
+  "sources": [
+    {
+      "type": "retailer-listing",
+      "url": "https://www.thebeerguy.ca/liquor-store-delivery/liqueur/other/cazulo-premium-cashew-feni/",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

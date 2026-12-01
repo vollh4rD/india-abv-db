@@ -1,0 +1,18 @@
+{
+  "id": "100-pipers-deluxe",
+  "brand": "100 Pipers",
+  "product": "Deluxe",
+  "manufacturer": "Pernod Ricard India",
+  "category": "whisky",
+  "abv": 42.8,
+  "abv_qualifier": "exact",
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Sources conflict: winewhiskyworld.com lists 40%.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.restaurantindia.in/article/top-20-trendy-whiskeys-you-must-try-once.13499",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

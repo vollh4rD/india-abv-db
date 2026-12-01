@@ -1,0 +1,18 @@
+{
+  "id": "samsara-gin",
+  "brand": "Samsara",
+  "product": "Indian Craft Gin",
+  "manufacturer": "Amrutsar Distilleries",
+  "category": "gin",
+  "abv": 42.8,
+  "abv_qualifier": "exact",
+  "notes": "Sourced from a third-party web page, not yet checked against a label.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://thespiritatlas.com/gin/indian-craft/samsara-gin",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

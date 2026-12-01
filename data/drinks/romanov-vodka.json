@@ -1,0 +1,18 @@
+{
+  "id": "romanov-vodka",
+  "brand": "Romanov",
+  "product": "Premium Vodka",
+  "manufacturer": "Inbrew Beverages",
+  "category": "vodka",
+  "abv": 42.8,
+  "abv_qualifier": "exact",
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Some listings say 40% or 37.5%.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://unsobered.com/romanov-vodka-price-variants-taste-and-full-review-india-guide",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

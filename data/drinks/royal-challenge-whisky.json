@@ -1,0 +1,18 @@
+{
+  "id": "royal-challenge-whisky",
+  "brand": "Royal Challenge",
+  "product": "Whisky",
+  "manufacturer": "Diageo India",
+  "category": "whisky",
+  "abv": 42.8,
+  "abv_qualifier": "exact",
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Single source.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://madirarate.com/blenders-pride-alcohol-percentage/",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

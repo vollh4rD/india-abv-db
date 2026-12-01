@@ -12,7 +12,13 @@
     750,
     1000
   ],
-  "sources": [],
-  "verified": false,
-  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Blog source; flavoured Remix variants not included.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://madirastore.com/magic-moments-alcohol-percentage/",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
 }

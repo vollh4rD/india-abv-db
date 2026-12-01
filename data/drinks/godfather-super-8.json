@@ -1,0 +1,18 @@
+{
+  "id": "godfather-super-8",
+  "brand": "Godfather",
+  "product": "Super 8",
+  "manufacturer": "Devans Modern Breweries",
+  "category": "beer",
+  "abv": 8,
+  "abv_qualifier": "max",
+  "notes": "Sourced from a third-party web page, not yet checked against a label.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.restaurantindia.in/article/top-5-strong-beer-brands-in-india-bold-brews-for-the-bold-drinker.14419",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

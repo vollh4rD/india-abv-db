@@ -10,7 +10,13 @@
     375,
     750
   ],
-  "sources": [],
-  "verified": false,
-  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Varies 12.5-13.5% by vintage.",
+  "sources": [
+    {
+      "type": "retailer-listing",
+      "url": "https://haywines.co.uk/products/sula-sauvignon-blanc",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
 }
