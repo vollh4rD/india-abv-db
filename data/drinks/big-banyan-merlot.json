@@ -1,0 +1,19 @@
+{
+  "id": "big-banyan-merlot",
+  "brand": "Big Banyan",
+  "product": "Merlot",
+  "manufacturer": "John Distilleries",
+  "category": "wine",
+  "abv": 14,
+  "abv_qualifier": "range",
+  "abv_min": 13,
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Listings vary 13-14%.",
+  "sources": [
+    {
+      "type": "retailer-listing",
+      "url": "https://uncleswinecellars.com/products/big-banyan-merlot",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

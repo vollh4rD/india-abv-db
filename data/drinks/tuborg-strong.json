@@ -11,7 +11,13 @@
     500,
     650
   ],
-  "sources": [],
-  "verified": false,
-  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Another blog gives about 6.5%.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.restaurantindia.in/article/top-5-strong-beer-brands-in-india-bold-brews-for-the-bold-drinker.14419",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
 }

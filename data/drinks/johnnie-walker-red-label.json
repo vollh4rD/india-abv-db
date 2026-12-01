@@ -1,0 +1,18 @@
+{
+  "id": "johnnie-walker-red-label",
+  "brand": "Johnnie Walker",
+  "product": "Red Label",
+  "manufacturer": "Diageo",
+  "category": "whisky",
+  "abv": 40,
+  "abv_qualifier": "exact",
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Imported strength; some Indian bottlings may be 42.8%.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://winewhiskyworld.com/article/350/alcohol-percentage-in-indian-drinks-beer-wine-whisky-more-2025-guide",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

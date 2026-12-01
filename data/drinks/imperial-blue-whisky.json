@@ -12,7 +12,13 @@
     750,
     1000
   ],
-  "sources": [],
-  "verified": false,
-  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+  "notes": "Sourced from a third-party web page, not yet checked against a label.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://winewhiskyworld.com/article/350/alcohol-percentage-in-indian-drinks-beer-wine-whisky-more-2025-guide",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
 }

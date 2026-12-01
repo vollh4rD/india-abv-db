@@ -9,7 +9,13 @@
   "pack_sizes_ml": [
     750
   ],
-  "sources": [],
-  "verified": false,
-  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Sipdirect lists 42.8%.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.theginguide.com/hapusa-gin.html",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
 }

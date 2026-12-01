@@ -1,0 +1,21 @@
+{
+  "id": "stranger-and-sons-gin",
+  "brand": "Stranger & Sons",
+  "product": "Gin",
+  "manufacturer": "Third Eye Distillery",
+  "category": "gin",
+  "abv": 42.8,
+  "abv_qualifier": "exact",
+  "pack_sizes_ml": [
+    700
+  ],
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Export retailer page; multiple listings agree.",
+  "sources": [
+    {
+      "type": "retailer-listing",
+      "url": "https://www.caskers.com/stranger-sons-gin/",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

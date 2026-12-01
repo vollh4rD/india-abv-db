@@ -4,14 +4,20 @@
   "product": "5000",
   "manufacturer": "AB InBev India",
   "category": "beer",
-  "abv": 8,
-  "abv_qualifier": "max",
+  "abv": 7,
+  "abv_qualifier": "exact",
   "pack_sizes_ml": [
     330,
     500,
     650
   ],
-  "sources": [],
-  "verified": false,
-  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Label likely reads < 8%.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://www.restaurantindia.in/article/top-5-strong-beer-brands-in-india-bold-brews-for-the-bold-drinker.14419",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
 }

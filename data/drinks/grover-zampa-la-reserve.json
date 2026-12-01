@@ -1,0 +1,21 @@
+{
+  "id": "grover-zampa-la-reserve",
+  "brand": "Grover Zampa",
+  "product": "La Reserve",
+  "manufacturer": "Grover Zampa Vineyards",
+  "category": "wine",
+  "abv": 13.5,
+  "abv_qualifier": "exact",
+  "pack_sizes_ml": [
+    750
+  ],
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Older vintages listed at 14%.",
+  "sources": [
+    {
+      "type": "retailer-listing",
+      "url": "https://www.tallidrinks.com/west-bengal/kolkata/wine/grover-zampa-la-reserve",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

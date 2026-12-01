@@ -10,7 +10,13 @@
     700,
     750
   ],
-  "sources": [],
-  "verified": false,
-  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Also 50% per restaurantindia.in.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://thewhiskeywash.com/whiskey-articles/7-best-value-indian-whiskies-in-2025/",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
 }

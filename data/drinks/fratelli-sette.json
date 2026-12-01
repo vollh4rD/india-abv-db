@@ -1,0 +1,18 @@
+{
+  "id": "fratelli-sette",
+  "brand": "Fratelli",
+  "product": "Sette",
+  "manufacturer": "Fratelli Vineyards",
+  "category": "wine",
+  "abv": 13.5,
+  "abv_qualifier": "exact",
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Some listings give 13-14%.",
+  "sources": [
+    {
+      "type": "retailer-listing",
+      "url": "https://uncleswinecellars.com/products/fratelli-sette",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

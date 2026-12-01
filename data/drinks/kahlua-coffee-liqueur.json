@@ -1,0 +1,21 @@
+{
+  "id": "kahlua-coffee-liqueur",
+  "brand": "Kahlua",
+  "product": "Coffee Liqueur",
+  "manufacturer": "Pernod Ricard",
+  "category": "liqueur",
+  "abv": 20,
+  "abv_qualifier": "exact",
+  "pack_sizes_ml": [
+    750
+  ],
+  "notes": "Sourced from a third-party web page, not yet checked against a label. US retailer; Indian label value not found.",
+  "sources": [
+    {
+      "type": "retailer-listing",
+      "url": "https://wineanthology.com/2329-kahula",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

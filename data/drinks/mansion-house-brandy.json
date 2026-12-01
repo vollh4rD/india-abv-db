@@ -1,0 +1,21 @@
+{
+  "id": "mansion-house-brandy",
+  "brand": "Mansion House",
+  "product": "French Brandy",
+  "manufacturer": "Tilaknagar Industries",
+  "category": "brandy",
+  "abv": 42.8,
+  "abv_qualifier": "exact",
+  "pack_sizes_ml": [
+    750
+  ],
+  "notes": "Sourced from a third-party web page, not yet checked against a label.",
+  "sources": [
+    {
+      "type": "retailer-listing",
+      "url": "https://sipdirect.com/products/mansion-house-finest-quality-matured-french-brandy",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

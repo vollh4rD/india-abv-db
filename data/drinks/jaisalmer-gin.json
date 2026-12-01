@@ -1,0 +1,18 @@
+{
+  "id": "jaisalmer-gin",
+  "brand": "Jaisalmer",
+  "product": "Indian Craft Gin",
+  "manufacturer": "Radico Khaitan",
+  "category": "gin",
+  "abv": 43,
+  "abv_qualifier": "exact",
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Indian Retailer lists 42.8%.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://unsobered.com/national-gin-and-tonic-day",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

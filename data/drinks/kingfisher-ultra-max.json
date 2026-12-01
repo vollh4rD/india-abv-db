@@ -1,0 +1,18 @@
+{
+  "id": "kingfisher-ultra-max",
+  "brand": "Kingfisher",
+  "product": "Ultra Max",
+  "manufacturer": "United Breweries",
+  "category": "beer",
+  "abv": 8,
+  "abv_qualifier": "max",
+  "notes": "Sourced from a third-party web page, not yet checked against a label. Blogs give 6-8%.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://whiskypricetoday.in/kingfisher-beer-alcohol-percentage/",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}

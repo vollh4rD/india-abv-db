@@ -1,0 +1,18 @@
+{
+  "id": "sula-brut",
+  "brand": "Sula",
+  "product": "Brut",
+  "manufacturer": "Sula Vineyards",
+  "category": "sparkling-wine",
+  "abv": 12,
+  "abv_qualifier": "exact",
+  "notes": "Sourced from a third-party web page, not yet checked against a label.",
+  "sources": [
+    {
+      "type": "other",
+      "url": "https://en.wikipedia.org/wiki/Sula_Vineyards",
+      "checked": "2026-12-01"
+    }
+  ],
+  "verified": false
+}
