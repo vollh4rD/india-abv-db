@@ -1,0 +1,17 @@
+{
+  "id": "kingfisher-premium",
+  "brand": "Kingfisher",
+  "product": "Premium Lager",
+  "manufacturer": "United Breweries",
+  "category": "beer",
+  "abv": 4.8,
+  "abv_qualifier": "exact",
+  "pack_sizes_ml": [
+    330,
+    500,
+    650
+  ],
+  "sources": [],
+  "verified": false,
+  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+}

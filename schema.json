@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://india-abv-db.vercel.app/schema.json",
+  "title": "India ABV DB drink entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "brand", "product", "category", "abv", "abv_qualifier", "sources", "verified"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Slug, must equal the file name without .json" },
+    "brand": { "type": "string", "minLength": 1 },
+    "product": { "type": "string", "minLength": 1, "description": "Variant name, e.g. 'Strong', 'Premium Lager'" },
+    "manufacturer": { "type": "string" },
+    "category": { "enum": ["beer", "whisky", "rum", "vodka", "gin", "brandy", "wine", "sparkling-wine", "tequila", "liqueur", "feni", "cider", "rtd", "other"] },
+    "abv": { "type": "number", "exclusiveMinimum": 0, "maximum": 80, "description": "Percent alcohol by volume as printed on the label. For ranges/maximums, the upper value." },
+    "abv_qualifier": { "enum": ["exact", "max", "range"], "description": "'max' when the label says '< X%' or 'max X%'" },
+    "abv_min": { "type": "number", "exclusiveMinimum": 0, "description": "Lower bound, only when abv_qualifier is 'range'" },
+    "pack_sizes_ml": { "type": "array", "items": { "type": "integer", "minimum": 1 }, "uniqueItems": true },
+    "states": { "type": "array", "items": { "type": "string", "pattern": "^[A-Z]{2}$" }, "description": "ISO 3166-2:IN state codes where this ABV applies. Omit if nationwide." },
+    "notes": { "type": "string" },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["type", "checked"],
+        "properties": {
+          "type": { "enum": ["label-photo", "brand-website", "excise-listing", "retailer-listing", "other"] },
+          "url": { "type": "string", "format": "uri" },
+          "checked": { "type": "string", "format": "date" }
+        }
+      }
+    },
+    "verified": { "type": "boolean", "description": "True only after a maintainer has confirmed the ABV against a cited source" }
+  }
+}

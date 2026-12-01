@@ -1,0 +1,18 @@
+{
+  "id": "mcdowells-no1-celebration-rum",
+  "brand": "McDowell's No.1",
+  "product": "Celebration Rum",
+  "manufacturer": "Diageo India",
+  "category": "rum",
+  "abv": 42.8,
+  "abv_qualifier": "exact",
+  "pack_sizes_ml": [
+    180,
+    375,
+    750,
+    1000
+  ],
+  "sources": [],
+  "verified": false,
+  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+}

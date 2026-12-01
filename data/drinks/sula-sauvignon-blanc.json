@@ -1,0 +1,16 @@
+{
+  "id": "sula-sauvignon-blanc",
+  "brand": "Sula",
+  "product": "Sauvignon Blanc",
+  "manufacturer": "Sula Vineyards",
+  "category": "wine",
+  "abv": 12.5,
+  "abv_qualifier": "exact",
+  "pack_sizes_ml": [
+    375,
+    750
+  ],
+  "sources": [],
+  "verified": false,
+  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+}

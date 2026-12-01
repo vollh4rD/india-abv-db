@@ -1,0 +1,18 @@
+{
+  "id": "old-monk-xxx-rum",
+  "brand": "Old Monk",
+  "product": "XXX Very Old Vatted Rum",
+  "manufacturer": "Mohan Meakin",
+  "category": "rum",
+  "abv": 42.8,
+  "abv_qualifier": "exact",
+  "pack_sizes_ml": [
+    180,
+    375,
+    750,
+    1000
+  ],
+  "sources": [],
+  "verified": false,
+  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+}

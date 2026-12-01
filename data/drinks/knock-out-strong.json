@@ -1,0 +1,17 @@
+{
+  "id": "knock-out-strong",
+  "brand": "Knock Out",
+  "product": "Strong",
+  "manufacturer": "AB InBev India",
+  "category": "beer",
+  "abv": 8,
+  "abv_qualifier": "max",
+  "pack_sizes_ml": [
+    330,
+    500,
+    650
+  ],
+  "sources": [],
+  "verified": false,
+  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+}

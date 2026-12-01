@@ -1,0 +1,16 @@
+{
+  "id": "paul-john-brilliance",
+  "brand": "Paul John",
+  "product": "Brilliance",
+  "manufacturer": "John Distilleries",
+  "category": "whisky",
+  "abv": 46,
+  "abv_qualifier": "exact",
+  "pack_sizes_ml": [
+    700,
+    750
+  ],
+  "sources": [],
+  "verified": false,
+  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+}

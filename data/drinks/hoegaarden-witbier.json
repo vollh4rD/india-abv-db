@@ -1,0 +1,16 @@
+{
+  "id": "hoegaarden-witbier",
+  "brand": "Hoegaarden",
+  "product": "Witbier",
+  "manufacturer": "AB InBev India",
+  "category": "beer",
+  "abv": 4.9,
+  "abv_qualifier": "exact",
+  "pack_sizes_ml": [
+    330,
+    500
+  ],
+  "sources": [],
+  "verified": false,
+  "notes": "Seed entry from common knowledge; ABV not yet checked against a label or brand source."
+}
